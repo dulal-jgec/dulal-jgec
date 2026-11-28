@@ -4,7 +4,7 @@
 
 I build secure, scalable backend systems with **Java, Spring Boot, Spring Security and PostgreSQL**, and pair them with **Next.js / React** frontends. I enjoy clean database design, reliable REST APIs and writing code that is easy to maintain.
 
-Currently interning as a Full Stack Developer at **Internmo**, building **MedCore HMS**, a multi-tenant Hospital Management System. I'm also learning Redis caching and System Design.
+Currently interned as a Full Stack Developer at **Internmo**, build **MedCore HMS**, a multi-tenant Hospital Management System. I'm also learning Redis caching and System Design.
 
 📫 Open to Java Backend, Full-Stack and Software Engineer roles (fresher).
 
